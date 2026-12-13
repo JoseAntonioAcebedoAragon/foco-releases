@@ -1,14 +1,15 @@
-# Foco · descargas
+# Foco · downloads
 
-**Foco** es una app Android para sesiones de fotos:
+**Foco** is an Android app for photo shoots:
 
-- **Espejo a pantalla completa** con la cámara del móvil (frontal o trasera, efecto espejo y estabilización), para que la persona fotografiada se vea mientras posa.
-- **Pasar fotos y vídeos** desde una cámara conectada por cable (Nikon, Canon, Sony, Fujifilm…) a la galería del móvil, por fechas, sin duplicados y en un álbum con el modelo de la cámara.
+- **Full-screen mirror** using the phone camera (front or rear, mirror effect and stabilization), so the person being photographed can see themselves while posing.
+- **Transfer photos and videos** from a camera connected by cable (Nikon, Canon, Sony, Fujifilm…) to the phone gallery, by date, skipping duplicates, into an album named after the camera model.
+- Available in English, Spanish, French, German, Italian and Portuguese: it follows the phone language.
 
-## Instalar
-Descarga `Foco.apk` de la [última versión](../../releases/latest) y ábrelo en el móvil (Android 6 o superior).
+## Install
+Download `Foco.apk` from the [latest release](../../releases/latest) and open it on your phone (Android 6 or later).
 
-## Actualizaciones
-Foco comprueba este repositorio una vez al día y avisa cuando hay una versión nueva; también puedes pulsar *Buscar actualizaciones* al final del panel de opciones (mantén pulsada la pantalla).
+## Updates
+Foco checks this repository once a day and lets you know when a new version is available. You can also tap *Check for updates* at the bottom of the options panel (press and hold the screen).
 
-Aquí solo se publica la app compilada.
+Only the compiled app is published here.
